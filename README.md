@@ -125,4 +125,4 @@ The frontend also falls back to local demo authentication when the API is not ru
 2. Add document parsing and ingestion after `POST /api/knowledge/upload`.
 3. Replace `backend/src/services/llmService.js` with AWS Bedrock model or Bedrock Agent calls.
 4. Convert `backend/src/services/mcpMemoryService.js` into a real MCP resource provider for learner memory.
-5. Store IoT telemetry from real devices through `POST /api/iot`.
+5. Store IoT telemetry from real devices through `POST /api/iot`..
